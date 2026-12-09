@@ -23,3 +23,9 @@
     Multiple files with non readable content besides the file with the password.
     file ./-file* Command shows whats inside the file then cat
     PW:6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+
+## Level 5 -> 6
+
+Bunch of directories and files. find -type f -readable ! -executable -size 1033c
+
+PW:pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
